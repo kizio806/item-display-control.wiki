@@ -1,31 +1,19 @@
-# Wiki Source Files
+# GitHub Wiki Source
 
-This folder contains markdown pages prepared for the GitHub Wiki for Item Display Control.
+This directory contains the source markdown files for the official [Item Display Control GitHub Wiki](https://github.com/kizio806/item-display-control/wiki).
 
-## Files
+All files here are automatically mirrored to the GitHub Wiki repository on every push to `main` via the [`.github/workflows/wiki-sync.yml`](https://github.com/kizio806/item-display-control/blob/main/.github/workflows/wiki-sync.yml) workflow.
 
-- `Home.md`
-- `Installation-and-Compatibility.md`
-- `User-Guide.md`
-- `Development-and-Release.md`
-- `Troubleshooting.md`
-- `_Sidebar.md`
+---
 
-## Publish to GitHub Wiki
+## 📑 Wiki Pages Index
 
-Option 1: Web UI copy-paste
-
-1. Open the repository Wiki tab
-2. Create pages with the same names
-3. Paste content from files in this folder
-
-Option 2: Push to wiki git repository
-
-```bash
-git clone https://github.com/kizio806/item-display-control.wiki.git /tmp/item-display-control-wiki
-cp docs/wiki/*.md /tmp/item-display-control-wiki/
-cd /tmp/item-display-control-wiki
-git add .
-git commit -m "docs(wiki): initialize project wiki pages"
-git push
-```
+| File | Wiki Page Title | Primary Topics |
+| :--- | :--- | :--- |
+| **[`Home.md`](Home.md)** | [Home](https://github.com/kizio806/item-display-control/wiki) | Overview, feature summary, quick keybinds, and navigation hub. |
+| **[`User-Guide.md`](User-Guide.md)** | [User Guide](https://github.com/kizio806/item-display-control/wiki/User-Guide) | In-game controls (`J`, `O`), protected targets, smart bypasses, item filter rules, and settings screen. |
+| **[`Configuration.md`](Configuration.md)** | [Configuration](https://github.com/kizio806/item-display-control/wiki/Configuration) | `.minecraft/config/itemdisplaycontrol.properties`, property breakdown, whitelist/blacklist rules, and persistence. |
+| **[`Installation-and-Compatibility.md`](Installation-and-Compatibility.md)** | [Installation and Compatibility](https://github.com/kizio806/item-display-control/wiki/Installation-and-Compatibility) | Supported versions (1.21.9–1.21.11, 26.1.x, 26.2.x, 26.3, 26.4–26.4.1), Java requirements (21 vs 25), and step-by-step guides for Fabric & NeoForge. |
+| **[`Gameplay-and-Fair-Play.md`](Gameplay-and-Fair-Play.md)** | [Gameplay & Mechanics Safety](https://github.com/kizio806/item-display-control/wiki/Gameplay-and-Fair-Play) | Client interaction interception, adjacent block placement mathematics, anti-cheat compliance, and fair play. |
+| **[`Troubleshooting.md`](Troubleshooting.md)** | [Troubleshooting](https://github.com/kizio806/item-display-control/wiki/Troubleshooting) | Resolving insertion problems, keybind conflicts, reset instructions, Java mismatch errors, and diagnostic logs. |
+| **[`Development-and-Release.md`](Development-and-Release.md)** | [Development and Release](https://github.com/kizio806/item-display-control/wiki/Development-and-Release) | Repository layout, branch maintenance model, hygiene rules (zero markers, wildcard imports, and @SuppressWarnings), build commands, and release automation. |

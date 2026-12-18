@@ -1,60 +1,49 @@
 # Item Display Control Wiki
 
-Welcome to the official wiki for **Item Display Control**.
+Welcome to the official **Item Display Control** documentation and wiki.
 
-Item Display Control is a client-side quality-of-life mod for Minecraft that prevents accidental right-click item insertion into common display, storage, and utility targets.
+**Item Display Control** is a lightweight, **100% client-side** Minecraft mod designed to prevent accidental item placements into display, storage, and utility blocks on both **Fabric** and **NeoForge**.
 
-[![CI](https://github.com/kizio806/item-display-control/actions/workflows/ci.yml/badge.svg)](https://github.com/kizio806/item-display-control/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/kizio806/item-display-control?sort=semver)](https://github.com/kizio806/item-display-control/releases)
-[![License](https://img.shields.io/github/license/kizio806/item-display-control)](https://github.com/kizio806/item-display-control/blob/main/LICENSE)
+---
 
-## Quick Navigation
+## 📚 Wiki Directory
 
-- [Installation and Compatibility](Installation-and-Compatibility.md)
-- [User Guide](User-Guide.md)
-- [Development and Release](Development-and-Release.md)
-- [Troubleshooting](Troubleshooting.md)
+| Page | Description |
+| :--- | :--- |
+| **[User Guide](User-Guide.md)** | Controls (`J`, `O`), protected targets, sneak & adjacent placement bypasses, item filter rules, and in-game settings. |
+| **[Configuration](Configuration.md)** | Explains `.minecraft/config/itemdisplaycontrol.properties`, per-target properties, item filtering precedence, and persistence. |
+| **[Installation & Compatibility](Installation-and-Compatibility.md)** | Supported Minecraft versions (1.21.9–1.21.11, 26.1.x, 26.2.x, 26.3, 26.4–26.4.1), Java runtime requirements (Java 21 vs 25), and installation guides. |
+| **[Gameplay & Mechanics Safety](Gameplay-and-Fair-Play.md)** | Deep dive into how client-side interaction interception works, adjacent placement mathematics, and fair play compliance. |
+| **[Troubleshooting & FAQ](Troubleshooting.md)** | Solutions for placement issues, keybinding conflicts, Java version errors, and configuration resets. |
+| **[Development & Release](Development-and-Release.md)** | Architecture overview, multi-branch workflow, Gradle build commands, strict test gates, and automated release pipeline. |
 
-## Project Snapshot
+---
 
-- Mod ID: `itemdisplaycontrol`
-- Supported loaders: `Fabric`, `NeoForge`
-- Java: `25`
-- Current active Minecraft patch line: `26.3`
-- Fabric validated game versions: `26.3`
-- NeoForge validated game versions: `26.3`
-- Current mod version: `1.0.0`
-- Default keys: `J` for toggle, `O` for settings
+## ⚡ Quick Reference
 
-Version metadata is managed in `gradle.properties` and validated during build by `publishReadyCheck`.
+### In-Game Keybinds (Defaults)
 
-## What This Mod Protects
+| Key | Action | Details |
+| :---: | :--- | :--- |
+| **`J`** | **Toggle Mod** | Instantly turns Item Display Control ON or OFF. |
+| **`O`** | **Open Settings** | Directly opens the in-game configuration screen. |
 
-- Item frames and glow item frames
-- Armor stands
-- Flower pots and decorated pots
-- Chiseled bookshelves and shelf-like blocks detected from registry path names
-- Lecterns
-- Jukeboxes
-- Campfires and soul campfires
-- Composters
-- Respawn anchors
+> *All keybinds are fully rebindable in Minecraft's **Options → Controls → Key Binds** under the **Item Display Control** category.*
 
-## What Makes This Mod Practical
+### Protection Targets Overview
 
-- Fully client-side implementation
-- Shared logic in `common` with thin loader integrations in `fabric` and `neoforge`
-- Fast in-game control through keybinds and a settings screen
-- Per-target enable or disable toggles
-- Global whitelist and blacklist rules for item IDs
-- Sneak bypass for intentional interactions
-- Adjacent block placement bypass when the held item is a block
+- **Item Frames & Glow Frames:** Blocks accidental item insertion and rotation.
+- **Armor Stands:** Prevents swapping equipped armor or held weapons.
+- **Flower & Decorated Pots:** Blocks planting flowers or inserting items into decorated pots.
+- **Chiseled Bookshelves & Shelves:** Prevents placing books or items into shelf slots.
+- **Lecterns & Jukeboxes:** Blocks swapping books or inserting music discs.
+- **Campfires, Composters & Respawn Anchors:** Prevents placing raw food, dumping compostables, or accidental anchor charging.
 
-## Important Links
+---
 
-- GitHub repository: https://github.com/kizio806/item-display-control
-- GitHub releases: https://github.com/kizio806/item-display-control/releases
-- Issues: https://github.com/kizio806/item-display-control/issues
-- Release process details: https://github.com/kizio806/item-display-control/blob/main/docs/RELEASES.md
-- Modrinth publishing copy: https://github.com/kizio806/item-display-control/blob/main/docs/MODRINTH.md
-- Changelog: https://github.com/kizio806/item-display-control/blob/main/CHANGELOG.md
+## 🌐 Project Links
+
+- **Source Code:** [GitHub Repository](https://github.com/kizio806/item-display-control)
+- **Mod Releases:** [GitHub Releases](https://github.com/kizio806/item-display-control/releases)
+- **Modrinth Project:** [Modrinth Page](https://modrinth.com/mod/item-display-control)
+- **Issue Tracker:** [GitHub Issues](https://github.com/kizio806/item-display-control/issues)
